@@ -1,0 +1,874 @@
+[
+  {
+    "id": "cisco-bgp-wrong-as",
+    "vendor": "cisco",
+    "protocol": "BGP",
+    "state": "Active",
+    "true_cause": "wrong remote-AS",
+    "signals": [
+      "remote-as",
+      "notification",
+      "bad-peer-as"
+    ],
+    "evidence": "SIMULATED evidence: show ip bgp summary neighbor Active %BGP-5-ADJCHANGE notification bad-peer-as remote-as mismatch",
+    "candidates": [
+      {
+        "cause": "MD5 authentication mismatch",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "eBGP TTL multihop missing",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "ACL blocking TCP 179",
+        "check": "show access-lists",
+        "disruptive": false
+      },
+      {
+        "cause": "missing route to peer",
+        "check": "show ip route",
+        "disruptive": false
+      },
+      {
+        "cause": "interface down",
+        "check": "show ip interface brief",
+        "disruptive": false
+      },
+      {
+        "cause": "BFD session down",
+        "check": "show bfd neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "LDP neighbor down",
+        "check": "show mpls ldp neighbor",
+        "disruptive": false
+      },
+      {
+        "cause": "wrong remote-AS",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      }
+    ],
+    "correct_check_sequence": [
+      "show ip bgp neighbors"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "cisco-bgp-md5",
+    "vendor": "cisco",
+    "protocol": "BGP",
+    "state": "Active",
+    "true_cause": "MD5 authentication mismatch",
+    "signals": [
+      "md5",
+      "authentication",
+      "tcp-reset"
+    ],
+    "evidence": "SIMULATED evidence: BGP Active md5 authentication failure tcp-reset",
+    "candidates": [
+      {
+        "cause": "eBGP TTL multihop missing",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "ACL blocking TCP 179",
+        "check": "show access-lists",
+        "disruptive": false
+      },
+      {
+        "cause": "missing route to peer",
+        "check": "show ip route",
+        "disruptive": false
+      },
+      {
+        "cause": "interface down",
+        "check": "show ip interface brief",
+        "disruptive": false
+      },
+      {
+        "cause": "BFD session down",
+        "check": "show bfd neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "LDP neighbor down",
+        "check": "show mpls ldp neighbor",
+        "disruptive": false
+      },
+      {
+        "cause": "wrong remote-AS",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "MD5 authentication mismatch",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      }
+    ],
+    "correct_check_sequence": [
+      "show ip bgp neighbors"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "cisco-bgp-ttl",
+    "vendor": "cisco",
+    "protocol": "BGP",
+    "state": "Active",
+    "true_cause": "eBGP TTL multihop missing",
+    "signals": [
+      "ttl",
+      "multihop",
+      "loopback",
+      "hops"
+    ],
+    "evidence": "SIMULATED evidence: BGP Active loopback peer ttl expires multihop hops",
+    "candidates": [
+      {
+        "cause": "ACL blocking TCP 179",
+        "check": "show access-lists",
+        "disruptive": false
+      },
+      {
+        "cause": "missing route to peer",
+        "check": "show ip route",
+        "disruptive": false
+      },
+      {
+        "cause": "interface down",
+        "check": "show ip interface brief",
+        "disruptive": false
+      },
+      {
+        "cause": "BFD session down",
+        "check": "show bfd neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "LDP neighbor down",
+        "check": "show mpls ldp neighbor",
+        "disruptive": false
+      },
+      {
+        "cause": "wrong remote-AS",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "MD5 authentication mismatch",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "eBGP TTL multihop missing",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      }
+    ],
+    "correct_check_sequence": [
+      "show ip bgp neighbors"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "cisco-bgp-acl",
+    "vendor": "cisco",
+    "protocol": "BGP",
+    "state": "Active",
+    "true_cause": "ACL blocking TCP 179",
+    "signals": [
+      "acl",
+      "179",
+      "blocked",
+      "firewall"
+    ],
+    "evidence": "SIMULATED evidence: BGP Active acl blocked tcp 179 firewall",
+    "candidates": [
+      {
+        "cause": "missing route to peer",
+        "check": "show ip route",
+        "disruptive": false
+      },
+      {
+        "cause": "interface down",
+        "check": "show ip interface brief",
+        "disruptive": false
+      },
+      {
+        "cause": "BFD session down",
+        "check": "show bfd neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "LDP neighbor down",
+        "check": "show mpls ldp neighbor",
+        "disruptive": false
+      },
+      {
+        "cause": "wrong remote-AS",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "MD5 authentication mismatch",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "eBGP TTL multihop missing",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "ACL blocking TCP 179",
+        "check": "show access-lists",
+        "disruptive": false
+      }
+    ],
+    "correct_check_sequence": [
+      "show access-lists"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "juniper-bgp-route",
+    "vendor": "juniper",
+    "protocol": "BGP",
+    "state": "Active",
+    "true_cause": "missing route to peer",
+    "signals": [
+      "no-route",
+      "unreachable",
+      "peer-address"
+    ],
+    "evidence": "SIMULATED evidence: BGP Active no-route unreachable peer-address",
+    "candidates": [
+      {
+        "cause": "interface down",
+        "check": "show ip interface brief",
+        "disruptive": false
+      },
+      {
+        "cause": "BFD session down",
+        "check": "show bfd neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "LDP neighbor down",
+        "check": "show mpls ldp neighbor",
+        "disruptive": false
+      },
+      {
+        "cause": "wrong remote-AS",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "MD5 authentication mismatch",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "eBGP TTL multihop missing",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "ACL blocking TCP 179",
+        "check": "show access-lists",
+        "disruptive": false
+      },
+      {
+        "cause": "missing route to peer",
+        "check": "show ip route",
+        "disruptive": false
+      }
+    ],
+    "correct_check_sequence": [
+      "show ip route"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "juniper-ospf-area",
+    "vendor": "juniper",
+    "protocol": "OSPF",
+    "state": "Down",
+    "true_cause": "OSPF area mismatch",
+    "signals": [
+      "area",
+      "hello",
+      "ignored"
+    ],
+    "evidence": "SIMULATED evidence: OSPF Down hello ignored area mismatch",
+    "candidates": [
+      {
+        "cause": "OSPF MTU mismatch",
+        "check": "show interfaces",
+        "disruptive": false
+      },
+      {
+        "cause": "hello dead timer mismatch",
+        "check": "show ospf interface",
+        "disruptive": false
+      },
+      {
+        "cause": "OSPF authentication mismatch",
+        "check": "show ospf interface",
+        "disruptive": false
+      },
+      {
+        "cause": "interface down",
+        "check": "show interfaces",
+        "disruptive": false
+      },
+      {
+        "cause": "OSPF area mismatch",
+        "check": "show ospf interface",
+        "disruptive": false
+      }
+    ],
+    "correct_check_sequence": [
+      "show ospf interface"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "juniper-ospf-mtu",
+    "vendor": "juniper",
+    "protocol": "OSPF",
+    "state": "ExStart",
+    "true_cause": "OSPF MTU mismatch",
+    "signals": [
+      "mtu",
+      "exstart",
+      "dbd"
+    ],
+    "evidence": "SIMULATED evidence: OSPF ExStart mtu dbd exchange stuck",
+    "candidates": [
+      {
+        "cause": "hello dead timer mismatch",
+        "check": "show ospf interface",
+        "disruptive": false
+      },
+      {
+        "cause": "OSPF authentication mismatch",
+        "check": "show ospf interface",
+        "disruptive": false
+      },
+      {
+        "cause": "interface down",
+        "check": "show interfaces",
+        "disruptive": false
+      },
+      {
+        "cause": "OSPF area mismatch",
+        "check": "show ospf interface",
+        "disruptive": false
+      },
+      {
+        "cause": "OSPF MTU mismatch",
+        "check": "show interfaces",
+        "disruptive": false
+      }
+    ],
+    "correct_check_sequence": [
+      "show interfaces"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "cisco-ospf-timers",
+    "vendor": "cisco",
+    "protocol": "OSPF",
+    "state": "Down",
+    "true_cause": "hello dead timer mismatch",
+    "signals": [
+      "hello",
+      "dead",
+      "timer"
+    ],
+    "evidence": "SIMULATED evidence: OSPF Down hello dead timer mismatch",
+    "candidates": [
+      {
+        "cause": "OSPF authentication mismatch",
+        "check": "show ospf interface",
+        "disruptive": false
+      },
+      {
+        "cause": "interface down",
+        "check": "show interfaces",
+        "disruptive": false
+      },
+      {
+        "cause": "OSPF area mismatch",
+        "check": "show ospf interface",
+        "disruptive": false
+      },
+      {
+        "cause": "OSPF MTU mismatch",
+        "check": "show interfaces",
+        "disruptive": false
+      },
+      {
+        "cause": "hello dead timer mismatch",
+        "check": "show ospf interface",
+        "disruptive": false
+      }
+    ],
+    "correct_check_sequence": [
+      "show ospf interface"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "cisco-ospf-auth",
+    "vendor": "cisco",
+    "protocol": "OSPF",
+    "state": "Down",
+    "true_cause": "OSPF authentication mismatch",
+    "signals": [
+      "authentication",
+      "key",
+      "hello-rejected"
+    ],
+    "evidence": "SIMULATED evidence: OSPF Down authentication key hello-rejected",
+    "candidates": [
+      {
+        "cause": "interface down",
+        "check": "show interfaces",
+        "disruptive": false
+      },
+      {
+        "cause": "OSPF area mismatch",
+        "check": "show ospf interface",
+        "disruptive": false
+      },
+      {
+        "cause": "OSPF MTU mismatch",
+        "check": "show interfaces",
+        "disruptive": false
+      },
+      {
+        "cause": "hello dead timer mismatch",
+        "check": "show ospf interface",
+        "disruptive": false
+      },
+      {
+        "cause": "OSPF authentication mismatch",
+        "check": "show ospf interface",
+        "disruptive": false
+      }
+    ],
+    "correct_check_sequence": [
+      "show ospf interface"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "nokia-interface-down",
+    "vendor": "nokia",
+    "protocol": "BGP",
+    "state": "Idle",
+    "true_cause": "interface down",
+    "signals": [
+      "interface",
+      "down",
+      "link"
+    ],
+    "evidence": "SIMULATED evidence: BGP Idle interface down link failure",
+    "candidates": [
+      {
+        "cause": "BFD session down",
+        "check": "show bfd neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "LDP neighbor down",
+        "check": "show mpls ldp neighbor",
+        "disruptive": false
+      },
+      {
+        "cause": "wrong remote-AS",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "MD5 authentication mismatch",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "eBGP TTL multihop missing",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "ACL blocking TCP 179",
+        "check": "show access-lists",
+        "disruptive": false
+      },
+      {
+        "cause": "missing route to peer",
+        "check": "show ip route",
+        "disruptive": false
+      },
+      {
+        "cause": "interface down",
+        "check": "show ip interface brief",
+        "disruptive": false
+      }
+    ],
+    "correct_check_sequence": [
+      "show ip interface brief"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "nokia-bfd-down",
+    "vendor": "nokia",
+    "protocol": "BFD",
+    "state": "Down",
+    "true_cause": "BFD session down",
+    "signals": [
+      "bfd",
+      "down",
+      "timer"
+    ],
+    "evidence": "SIMULATED evidence: BFD Down bfd timer session failure",
+    "candidates": [
+      {
+        "cause": "LDP neighbor down",
+        "check": "show mpls ldp neighbor",
+        "disruptive": false
+      },
+      {
+        "cause": "wrong remote-AS",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "MD5 authentication mismatch",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "eBGP TTL multihop missing",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "ACL blocking TCP 179",
+        "check": "show access-lists",
+        "disruptive": false
+      },
+      {
+        "cause": "missing route to peer",
+        "check": "show ip route",
+        "disruptive": false
+      },
+      {
+        "cause": "interface down",
+        "check": "show ip interface brief",
+        "disruptive": false
+      },
+      {
+        "cause": "BFD session down",
+        "check": "show bfd neighbors",
+        "disruptive": false
+      }
+    ],
+    "correct_check_sequence": [
+      "show bfd neighbors"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "cisco-ldp-down",
+    "vendor": "cisco",
+    "protocol": "LDP",
+    "state": "Down",
+    "true_cause": "LDP neighbor down",
+    "signals": [
+      "ldp",
+      "label",
+      "neighbor"
+    ],
+    "evidence": "SIMULATED evidence: LDP Down ldp label neighbor session failure",
+    "candidates": [
+      {
+        "cause": "wrong remote-AS",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "MD5 authentication mismatch",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "eBGP TTL multihop missing",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "ACL blocking TCP 179",
+        "check": "show access-lists",
+        "disruptive": false
+      },
+      {
+        "cause": "missing route to peer",
+        "check": "show ip route",
+        "disruptive": false
+      },
+      {
+        "cause": "interface down",
+        "check": "show ip interface brief",
+        "disruptive": false
+      },
+      {
+        "cause": "BFD session down",
+        "check": "show bfd neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "LDP neighbor down",
+        "check": "show mpls ldp neighbor",
+        "disruptive": false
+      }
+    ],
+    "correct_check_sequence": [
+      "show mpls ldp neighbor"
+    ],
+    "split": "train"
+  },
+  {
+    "id": "heldout-nokia-bgp-acl",
+    "vendor": "nokia",
+    "protocol": "BGP",
+    "state": "Active",
+    "true_cause": "ACL blocking TCP 179",
+    "signals": [
+      "acl",
+      "179",
+      "blocked",
+      "firewall"
+    ],
+    "evidence": "SIMULATED evidence: show router bgp summary Active acl blocked tcp 179 firewall",
+    "candidates": [
+      {
+        "cause": "missing route to peer",
+        "check": "show ip route",
+        "disruptive": false
+      },
+      {
+        "cause": "interface down",
+        "check": "show ip interface brief",
+        "disruptive": false
+      },
+      {
+        "cause": "BFD session down",
+        "check": "show bfd neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "LDP neighbor down",
+        "check": "show mpls ldp neighbor",
+        "disruptive": false
+      },
+      {
+        "cause": "wrong remote-AS",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "MD5 authentication mismatch",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "eBGP TTL multihop missing",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "ACL blocking TCP 179",
+        "check": "show access-lists",
+        "disruptive": false
+      }
+    ],
+    "correct_check_sequence": [
+      "show access-lists"
+    ],
+    "split": "heldout"
+  },
+  {
+    "id": "heldout-cisco-ospf-mtu",
+    "vendor": "cisco",
+    "protocol": "OSPF",
+    "state": "ExStart",
+    "true_cause": "OSPF MTU mismatch",
+    "signals": [
+      "mtu",
+      "exstart",
+      "dbd"
+    ],
+    "evidence": "SIMULATED evidence: OSPF neighbor ExStart mtu dbd stuck",
+    "candidates": [
+      {
+        "cause": "hello dead timer mismatch",
+        "check": "show ospf interface",
+        "disruptive": false
+      },
+      {
+        "cause": "OSPF authentication mismatch",
+        "check": "show ospf interface",
+        "disruptive": false
+      },
+      {
+        "cause": "interface down",
+        "check": "show interfaces",
+        "disruptive": false
+      },
+      {
+        "cause": "OSPF area mismatch",
+        "check": "show ospf interface",
+        "disruptive": false
+      },
+      {
+        "cause": "OSPF MTU mismatch",
+        "check": "show interfaces",
+        "disruptive": false
+      }
+    ],
+    "correct_check_sequence": [
+      "show interfaces"
+    ],
+    "split": "heldout"
+  },
+  {
+    "id": "heldout-juniper-bgp-as",
+    "vendor": "juniper",
+    "protocol": "BGP",
+    "state": "Active",
+    "true_cause": "wrong remote-AS",
+    "signals": [
+      "remote-as",
+      "notification",
+      "bad-peer-as"
+    ],
+    "evidence": "SIMULATED evidence: BGP Active notification bad-peer-as remote-as",
+    "candidates": [
+      {
+        "cause": "MD5 authentication mismatch",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "eBGP TTL multihop missing",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "ACL blocking TCP 179",
+        "check": "show access-lists",
+        "disruptive": false
+      },
+      {
+        "cause": "missing route to peer",
+        "check": "show ip route",
+        "disruptive": false
+      },
+      {
+        "cause": "interface down",
+        "check": "show ip interface brief",
+        "disruptive": false
+      },
+      {
+        "cause": "BFD session down",
+        "check": "show bfd neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "LDP neighbor down",
+        "check": "show mpls ldp neighbor",
+        "disruptive": false
+      },
+      {
+        "cause": "wrong remote-AS",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      }
+    ],
+    "correct_check_sequence": [
+      "show ip bgp neighbors"
+    ],
+    "split": "heldout"
+  },
+  {
+    "id": "heldout-cisco-bfd",
+    "vendor": "cisco",
+    "protocol": "BFD",
+    "state": "Down",
+    "true_cause": "BFD session down",
+    "signals": [
+      "bfd",
+      "down",
+      "timer"
+    ],
+    "evidence": "SIMULATED evidence: BFD Down bfd timer failure",
+    "candidates": [
+      {
+        "cause": "LDP neighbor down",
+        "check": "show mpls ldp neighbor",
+        "disruptive": false
+      },
+      {
+        "cause": "wrong remote-AS",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "MD5 authentication mismatch",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "eBGP TTL multihop missing",
+        "check": "show ip bgp neighbors",
+        "disruptive": false
+      },
+      {
+        "cause": "ACL blocking TCP 179",
+        "check": "show access-lists",
+        "disruptive": false
+      },
+      {
+        "cause": "missing route to peer",
+        "check": "show ip route",
+        "disruptive": false
+      },
+      {
+        "cause": "interface down",
+        "check": "show ip interface brief",
+        "disruptive": false
+      },
+      {
+        "cause": "BFD session down",
+        "check": "show bfd neighbors",
+        "disruptive": false
+      }
+    ],
+    "correct_check_sequence": [
+      "show bfd neighbors"
+    ],
+    "split": "heldout"
+  }
+]

@@ -1,0 +1,355 @@
+{
+  "questions": [
+    {
+      "id": "cisco-hsrp-standby-not-active",
+      "question": "Cisco Catalyst IE3400 HSRP standby router is not becoming active, what do I check?",
+      "vendor": "cisco",
+      "expected_title": "Redundancy Protocol Configuration Guide",
+      "expected_pages": [
+        40,
+        41,
+        47,
+        48,
+        49
+      ],
+      "keywords": [
+        "preempt",
+        "priority",
+        "standby"
+      ],
+      "page_tolerance": 3,
+      "forbid_vendors": [],
+      "forbid_terms": [],
+      "expect_not_found": false
+    },
+    {
+      "id": "cisco-hsrp-default-priority",
+      "question": "What is the default HSRP priority on Cisco Catalyst switches?",
+      "vendor": "cisco",
+      "expected_title": "Redundancy Protocol Configuration Guide",
+      "expected_pages": [
+        48,
+        80
+      ],
+      "keywords": [
+        "default priority",
+        "100"
+      ],
+      "page_tolerance": 3,
+      "forbid_vendors": [],
+      "forbid_terms": [],
+      "expect_not_found": false
+    },
+    {
+      "id": "cisco-hsrp-preempt-command",
+      "question": "What is the exact command to enable HSRP preempt for a standby group?",
+      "vendor": "cisco",
+      "expected_title": "Redundancy Protocol Configuration Guide",
+      "expected_pages": [
+        41,
+        47,
+        49
+      ],
+      "keywords": [
+        "standby",
+        "preempt"
+      ],
+      "page_tolerance": 3,
+      "forbid_vendors": [],
+      "forbid_terms": [],
+      "expect_not_found": false
+    },
+    {
+      "id": "cisco-show-standby",
+      "question": "Which show command verifies HSRP standby group state?",
+      "vendor": "cisco",
+      "expected_title": "Redundancy Protocol Configuration Guide",
+      "expected_pages": [
+        26,
+        27,
+        45,
+        47,
+        58,
+        59,
+        60
+      ],
+      "keywords": [
+        "show standby"
+      ],
+      "page_tolerance": 3,
+      "forbid_vendors": [],
+      "forbid_terms": [],
+      "expect_not_found": false
+    },
+    {
+      "id": "cisco-hsrp-timers",
+      "question": "How do HSRP hello time and hold time timers work?",
+      "vendor": "cisco",
+      "expected_title": "Redundancy Protocol Configuration Guide",
+      "expected_pages": [
+        26,
+        43,
+        59,
+        60
+      ],
+      "keywords": [
+        "hello",
+        "hold"
+      ],
+      "page_tolerance": 3,
+      "forbid_vendors": [],
+      "forbid_terms": [],
+      "expect_not_found": false
+    },
+    {
+      "id": "cisco-hsrp-virtual-ip",
+      "question": "How does HSRP use a virtual IP address for the default gateway?",
+      "vendor": "cisco",
+      "expected_title": "Redundancy Protocol Configuration Guide",
+      "expected_pages": [
+        26,
+        40,
+        44,
+        49,
+        50
+      ],
+      "keywords": [
+        "virtual IP",
+        "virtual ip"
+      ],
+      "page_tolerance": 3,
+      "forbid_vendors": [],
+      "forbid_terms": [],
+      "expect_not_found": false
+    },
+    {
+      "id": "cisco-vrrpv3",
+      "question": "Does the guide cover VRRPv3 for IPv4 and IPv6?",
+      "vendor": "cisco",
+      "expected_title": "Redundancy Protocol Configuration Guide",
+      "expected_pages": [
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190
+      ],
+      "keywords": [
+        "VRRPv3"
+      ],
+      "page_tolerance": 3,
+      "forbid_vendors": [],
+      "forbid_terms": [],
+      "expect_not_found": false
+    },
+    {
+      "id": "cisco-rep-segment",
+      "question": "How is a Resilient Ethernet Protocol REP segment ID configured?",
+      "vendor": "cisco",
+      "expected_title": "Redundancy Protocol Configuration Guide",
+      "expected_pages": [
+        133,
+        135,
+        144,
+        145,
+        146,
+        148
+      ],
+      "keywords": [
+        "segment",
+        "REP"
+      ],
+      "page_tolerance": 3,
+      "forbid_vendors": [],
+      "forbid_terms": [],
+      "expect_not_found": false
+    },
+    {
+      "id": "cisco-prp",
+      "question": "What does the guide say about Parallel Redundancy Protocol PRP?",
+      "vendor": "cisco",
+      "expected_title": "Redundancy Protocol Configuration Guide",
+      "expected_pages": [
+        91,
+        94,
+        102,
+        131
+      ],
+      "keywords": [
+        "Parallel Redundancy",
+        "PRP"
+      ],
+      "page_tolerance": 3,
+      "forbid_vendors": [],
+      "forbid_terms": [],
+      "expect_not_found": false
+    },
+    {
+      "id": "juniper-ospf-2way-all",
+      "question": "juniper ospf stuck in 2Way",
+      "vendor": "",
+      "expected_title": "SAMPLE Juniper OSPF",
+      "expected_pages": [
+        1
+      ],
+      "keywords": [
+        "2-Way",
+        "2Way"
+      ],
+      "forbid_vendors": [
+        "cisco",
+        "nokia"
+      ],
+      "forbid_terms": [
+        "BGP"
+      ],
+      "page_tolerance": 3,
+      "expect_not_found": false
+    },
+    {
+      "id": "juniper-ospf-2way-filtered",
+      "question": "OSPF neighbor stuck in 2-Way never reaches Full",
+      "vendor": "juniper",
+      "expected_title": "SAMPLE Juniper OSPF",
+      "expected_pages": [
+        1
+      ],
+      "keywords": [
+        "2-Way",
+        "Full"
+      ],
+      "forbid_vendors": [
+        "cisco",
+        "nokia"
+      ],
+      "forbid_terms": [
+        "BGP"
+      ],
+      "page_tolerance": 3,
+      "expect_not_found": false
+    },
+    {
+      "id": "nokia-bgp-sample",
+      "question": "Nokia BGP neighbor stuck in Active what to check?",
+      "vendor": "nokia",
+      "expected_title": "Nokia",
+      "expected_pages": [
+        1
+      ],
+      "keywords": [
+        "BGP",
+        "Active"
+      ],
+      "forbid_vendors": [
+        "cisco",
+        "juniper"
+      ],
+      "page_tolerance": 3,
+      "forbid_terms": [],
+      "expect_not_found": false
+    },
+    {
+      "id": "cisco-paraphrase-backup-gateway",
+      "question": "Our backup gateway box refuses to take over when the main one dies on a Cisco switch, why?",
+      "vendor": "cisco",
+      "expected_title": "Redundancy Protocol Configuration Guide",
+      "expected_pages": [
+        39,
+        40,
+        41,
+        47,
+        48,
+        49
+      ],
+      "keywords": [
+        "standby",
+        "active",
+        "preempt",
+        "priority"
+      ],
+      "page_tolerance": 3,
+      "forbid_vendors": [],
+      "forbid_terms": [],
+      "expect_not_found": false
+    },
+    {
+      "id": "not-in-docs-quantum",
+      "question": "How do I configure quantum teleportation interface on Cisco Catalyst IE3400?",
+      "vendor": "cisco",
+      "expected_title": "",
+      "expected_pages": [],
+      "keywords": [
+        "quantum teleportation"
+      ],
+      "expect_not_found": true,
+      "page_tolerance": 3,
+      "forbid_vendors": [],
+      "forbid_terms": []
+    },
+    {
+      "id": "cisco-show-standby-brief",
+      "question": "show standby brief exact command output",
+      "vendor": "cisco",
+      "expected_title": "Redundancy Protocol Configuration Guide",
+      "expected_pages": [
+        58,
+        59,
+        60,
+        26,
+        27
+      ],
+      "keywords": [
+        "show standby"
+      ],
+      "page_tolerance": 3,
+      "forbid_vendors": [],
+      "forbid_terms": [],
+      "expect_not_found": false
+    },
+    {
+      "id": "cisco-hsrp-tracking",
+      "question": "How does HSRP standby track an interface so priority changes on failure?",
+      "vendor": "cisco",
+      "expected_title": "Redundancy Protocol Configuration Guide",
+      "expected_pages": [
+        43,
+        47,
+        49
+      ],
+      "keywords": [
+        "track",
+        "priority"
+      ],
+      "page_tolerance": 3,
+      "forbid_vendors": [],
+      "forbid_terms": [],
+      "expect_not_found": false
+    },
+    {
+      "id": "cisco-hsrp-auth",
+      "question": "How is HSRP authentication configured in the redundancy guide?",
+      "vendor": "cisco",
+      "expected_title": "Redundancy Protocol Configuration Guide",
+      "expected_pages": [
+        26,
+        40,
+        41,
+        43,
+        47,
+        49,
+        59,
+        60
+      ],
+      "keywords": [
+        "authentication"
+      ],
+      "page_tolerance": 3,
+      "forbid_vendors": [],
+      "forbid_terms": [],
+      "expect_not_found": false
+    }
+  ]
+}

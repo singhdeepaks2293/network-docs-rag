@@ -1,0 +1,385 @@
+[
+  {
+    "id": "cisco-hsrp-standby-not-active",
+    "pass_": true,
+    "citation_hit": true,
+    "keyword": true,
+    "pollution": 0,
+    "retrieval": "hybrid-qdrant",
+    "latency": 0.07,
+    "top": [
+      [
+        "cisco",
+        39
+      ],
+      [
+        "cisco",
+        55
+      ],
+      [
+        "cisco",
+        58
+      ]
+    ]
+  },
+  {
+    "id": "cisco-hsrp-default-priority",
+    "pass_": true,
+    "citation_hit": true,
+    "keyword": true,
+    "pollution": 0,
+    "retrieval": "hybrid-qdrant",
+    "latency": 0.04,
+    "top": [
+      [
+        "cisco",
+        51
+      ],
+      [
+        "cisco",
+        46
+      ],
+      [
+        "cisco",
+        48
+      ]
+    ]
+  },
+  {
+    "id": "cisco-hsrp-preempt-command",
+    "pass_": true,
+    "citation_hit": true,
+    "keyword": true,
+    "pollution": 0,
+    "retrieval": "hybrid-qdrant",
+    "latency": 0.04,
+    "top": [
+      [
+        "cisco",
+        47
+      ],
+      [
+        "cisco",
+        59
+      ],
+      [
+        "cisco",
+        26
+      ]
+    ]
+  },
+  {
+    "id": "cisco-show-standby",
+    "pass_": true,
+    "citation_hit": true,
+    "keyword": true,
+    "pollution": 0,
+    "retrieval": "hybrid-qdrant",
+    "latency": 0.04,
+    "top": [
+      [
+        "cisco",
+        45
+      ],
+      [
+        "cisco",
+        59
+      ],
+      [
+        "cisco",
+        58
+      ]
+    ]
+  },
+  {
+    "id": "cisco-hsrp-timers",
+    "pass_": true,
+    "citation_hit": true,
+    "keyword": true,
+    "pollution": 0,
+    "retrieval": "hybrid-qdrant",
+    "latency": 0.04,
+    "top": [
+      [
+        "cisco",
+        43
+      ],
+      [
+        "cisco",
+        56
+      ],
+      [
+        "cisco",
+        60
+      ]
+    ]
+  },
+  {
+    "id": "cisco-hsrp-virtual-ip",
+    "pass_": true,
+    "citation_hit": true,
+    "keyword": true,
+    "pollution": 0,
+    "retrieval": "hybrid-qdrant",
+    "latency": 0.04,
+    "top": [
+      [
+        "cisco",
+        39
+      ],
+      [
+        "cisco",
+        52
+      ],
+      [
+        "cisco",
+        39
+      ]
+    ]
+  },
+  {
+    "id": "cisco-vrrpv3",
+    "pass_": true,
+    "citation_hit": true,
+    "keyword": true,
+    "pollution": 0,
+    "retrieval": "hybrid-qdrant",
+    "latency": 0.04,
+    "top": [
+      [
+        "cisco",
+        184
+      ],
+      [
+        "cisco",
+        183
+      ],
+      [
+        "cisco",
+        183
+      ]
+    ]
+  },
+  {
+    "id": "cisco-rep-segment",
+    "pass_": true,
+    "citation_hit": true,
+    "keyword": true,
+    "pollution": 0,
+    "retrieval": "hybrid-qdrant",
+    "latency": 0.04,
+    "top": [
+      [
+        "cisco",
+        146
+      ],
+      [
+        "cisco",
+        133
+      ],
+      [
+        "cisco",
+        146
+      ]
+    ]
+  },
+  {
+    "id": "cisco-prp",
+    "pass_": true,
+    "citation_hit": true,
+    "keyword": true,
+    "pollution": 0,
+    "retrieval": "hybrid-qdrant",
+    "latency": 0.04,
+    "top": [
+      [
+        "cisco",
+        94
+      ],
+      [
+        "cisco",
+        91
+      ],
+      [
+        "cisco",
+        94
+      ]
+    ]
+  },
+  {
+    "id": "juniper-ospf-2way-all",
+    "pass_": false,
+    "citation_hit": true,
+    "keyword": true,
+    "pollution": 9,
+    "retrieval": "hybrid-qdrant",
+    "latency": 0.04,
+    "top": [
+      [
+        "juniper",
+        1
+      ],
+      [
+        "juniper",
+        1
+      ],
+      [
+        "cisco",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "juniper-ospf-2way-filtered",
+    "pass_": true,
+    "citation_hit": true,
+    "keyword": true,
+    "pollution": 0,
+    "retrieval": "hybrid-qdrant",
+    "latency": 0.03,
+    "top": [
+      [
+        "juniper",
+        1
+      ],
+      [
+        "juniper",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "nokia-bgp-sample",
+    "pass_": true,
+    "citation_hit": true,
+    "keyword": true,
+    "pollution": 0,
+    "retrieval": "hybrid-qdrant",
+    "latency": 0.03,
+    "top": [
+      [
+        "nokia",
+        1
+      ],
+      [
+        "nokia",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "cisco-paraphrase-backup-gateway",
+    "pass_": false,
+    "citation_hit": false,
+    "keyword": true,
+    "pollution": 0,
+    "retrieval": "hybrid-qdrant",
+    "latency": 0.04,
+    "top": [
+      [
+        "cisco",
+        210
+      ],
+      [
+        "cisco",
+        199
+      ],
+      [
+        "cisco",
+        210
+      ]
+    ]
+  },
+  {
+    "id": "not-in-docs-quantum",
+    "pass_": true,
+    "citation_hit": false,
+    "keyword": false,
+    "pollution": 0,
+    "retrieval": "hybrid-qdrant",
+    "latency": 0.05,
+    "top": [
+      [
+        "cisco",
+        53
+      ],
+      [
+        "cisco",
+        180
+      ],
+      [
+        "cisco",
+        43
+      ]
+    ]
+  },
+  {
+    "id": "cisco-show-standby-brief",
+    "pass_": true,
+    "citation_hit": true,
+    "keyword": true,
+    "pollution": 0,
+    "retrieval": "hybrid-qdrant",
+    "latency": 0.04,
+    "top": [
+      [
+        "cisco",
+        58
+      ],
+      [
+        "cisco",
+        47
+      ],
+      [
+        "cisco",
+        26
+      ]
+    ]
+  },
+  {
+    "id": "cisco-hsrp-tracking",
+    "pass_": true,
+    "citation_hit": true,
+    "keyword": true,
+    "pollution": 0,
+    "retrieval": "hybrid-qdrant",
+    "latency": 0.04,
+    "top": [
+      [
+        "cisco",
+        47
+      ],
+      [
+        "cisco",
+        49
+      ],
+      [
+        "cisco",
+        47
+      ]
+    ]
+  },
+  {
+    "id": "cisco-hsrp-auth",
+    "pass_": true,
+    "citation_hit": true,
+    "keyword": true,
+    "pollution": 0,
+    "retrieval": "hybrid-qdrant",
+    "latency": 0.04,
+    "top": [
+      [
+        "cisco",
+        61
+      ],
+      [
+        "cisco",
+        56
+      ],
+      [
+        "cisco",
+        62
+      ]
+    ]
+  }
+]

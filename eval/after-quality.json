@@ -1,0 +1,501 @@
+{
+  "total": 17,
+  "passed": 16,
+  "failed": 1,
+  "pollution_total": 0,
+  "rows": [
+    {
+      "id": "cisco-hsrp-standby-not-active",
+      "pass": true,
+      "citation_hit": true,
+      "keyword": true,
+      "pollution": 0,
+      "retrieval": "hybrid-qdrant",
+      "retrieval_reason": "",
+      "reranker": "hybrid-mmr",
+      "latency": 0.117,
+      "mode_used": "",
+      "top": [
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 39
+        },
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 47
+        },
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 26
+        }
+      ]
+    },
+    {
+      "id": "cisco-hsrp-default-priority",
+      "pass": false,
+      "citation_hit": true,
+      "keyword": false,
+      "pollution": 0,
+      "retrieval": "hybrid-qdrant",
+      "retrieval_reason": "",
+      "reranker": "hybrid-mmr",
+      "latency": 0.095,
+      "mode_used": "",
+      "top": [
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 47
+        },
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 4
+        },
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 60
+        }
+      ]
+    },
+    {
+      "id": "cisco-hsrp-preempt-command",
+      "pass": true,
+      "citation_hit": true,
+      "keyword": true,
+      "pollution": 0,
+      "retrieval": "hybrid-qdrant",
+      "retrieval_reason": "",
+      "reranker": "hybrid-mmr",
+      "latency": 0.086,
+      "mode_used": "",
+      "top": [
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 59
+        },
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 43
+        },
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 44
+        }
+      ]
+    },
+    {
+      "id": "cisco-show-standby",
+      "pass": true,
+      "citation_hit": true,
+      "keyword": true,
+      "pollution": 0,
+      "retrieval": "hybrid-qdrant",
+      "retrieval_reason": "",
+      "reranker": "hybrid-mmr",
+      "latency": 0.078,
+      "mode_used": "",
+      "top": [
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 59
+        },
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 43
+        },
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 44
+        }
+      ]
+    },
+    {
+      "id": "cisco-hsrp-timers",
+      "pass": true,
+      "citation_hit": true,
+      "keyword": true,
+      "pollution": 0,
+      "retrieval": "hybrid-qdrant",
+      "retrieval_reason": "",
+      "reranker": "hybrid-mmr",
+      "latency": 0.073,
+      "mode_used": "",
+      "top": [
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 56
+        },
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 4
+        },
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 61
+        }
+      ]
+    },
+    {
+      "id": "cisco-hsrp-virtual-ip",
+      "pass": true,
+      "citation_hit": true,
+      "keyword": true,
+      "pollution": 0,
+      "retrieval": "hybrid-qdrant",
+      "retrieval_reason": "",
+      "reranker": "hybrid-mmr",
+      "latency": 0.086,
+      "mode_used": "",
+      "top": [
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 42
+        },
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 26
+        },
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 39
+        }
+      ]
+    },
+    {
+      "id": "cisco-vrrpv3",
+      "pass": true,
+      "citation_hit": true,
+      "keyword": true,
+      "pollution": 0,
+      "retrieval": "hybrid-qdrant",
+      "retrieval_reason": "",
+      "reranker": "hybrid-mmr",
+      "latency": 0.073,
+      "mode_used": "",
+      "top": [
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 184
+        },
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 187
+        },
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 42
+        }
+      ]
+    },
+    {
+      "id": "cisco-rep-segment",
+      "pass": true,
+      "citation_hit": true,
+      "keyword": true,
+      "pollution": 0,
+      "retrieval": "hybrid-qdrant",
+      "retrieval_reason": "",
+      "reranker": "hybrid-mmr",
+      "latency": 0.081,
+      "mode_used": "",
+      "top": [
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 6
+        },
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 133
+        },
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 159
+        }
+      ]
+    },
+    {
+      "id": "cisco-prp",
+      "pass": true,
+      "citation_hit": true,
+      "keyword": true,
+      "pollution": 0,
+      "retrieval": "hybrid-qdrant",
+      "retrieval_reason": "",
+      "reranker": "hybrid-mmr",
+      "latency": 0.089,
+      "mode_used": "",
+      "top": [
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 37
+        },
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 91
+        },
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "juniper-ospf-2way-all",
+      "pass": true,
+      "citation_hit": true,
+      "keyword": true,
+      "pollution": 0,
+      "retrieval": "hybrid-qdrant",
+      "retrieval_reason": "",
+      "reranker": "hybrid-mmr",
+      "latency": 0.031,
+      "mode_used": "",
+      "top": [
+        {
+          "vendor": "juniper",
+          "title": "SAMPLE Juniper OSPF adjacency stuck",
+          "page": 1
+        },
+        {
+          "vendor": "juniper",
+          "title": "SAMPLE Juniper OSPF adjacency stuck",
+          "page": 1
+        },
+        {
+          "vendor": "juniper",
+          "title": "SAMPLE Juniper OSPF adjacency stuck",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "juniper-ospf-2way-filtered",
+      "pass": true,
+      "citation_hit": true,
+      "keyword": true,
+      "pollution": 0,
+      "retrieval": "hybrid-qdrant",
+      "retrieval_reason": "",
+      "reranker": "hybrid-mmr",
+      "latency": 0.032,
+      "mode_used": "",
+      "top": [
+        {
+          "vendor": "juniper",
+          "title": "SAMPLE Juniper OSPF adjacency stuck",
+          "page": 1
+        },
+        {
+          "vendor": "juniper",
+          "title": "SAMPLE Juniper OSPF adjacency stuck",
+          "page": 1
+        },
+        {
+          "vendor": "juniper",
+          "title": "SAMPLE Juniper OSPF adjacency stuck",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "nokia-bgp-sample",
+      "pass": true,
+      "citation_hit": true,
+      "keyword": true,
+      "pollution": 0,
+      "retrieval": "hybrid-qdrant",
+      "retrieval_reason": "",
+      "reranker": "hybrid-mmr",
+      "latency": 0.032,
+      "mode_used": "",
+      "top": [
+        {
+          "vendor": "nokia",
+          "title": "SAMPLE Nokia SR OS BGP troubleshooting",
+          "page": 1
+        },
+        {
+          "vendor": "nokia",
+          "title": "SAMPLE Nokia SR OS BGP troubleshooting",
+          "page": 1
+        },
+        {
+          "vendor": "nokia",
+          "title": "SAMPLE Nokia SR OS BGP troubleshooting",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "cisco-paraphrase-backup-gateway",
+      "pass": true,
+      "citation_hit": true,
+      "keyword": true,
+      "pollution": 0,
+      "retrieval": "hybrid-qdrant",
+      "retrieval_reason": "",
+      "reranker": "hybrid-mmr",
+      "latency": 0.106,
+      "mode_used": "",
+      "top": [
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 100
+        },
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 215
+        },
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 199
+        }
+      ]
+    },
+    {
+      "id": "not-in-docs-quantum",
+      "pass": true,
+      "citation_hit": false,
+      "keyword": false,
+      "pollution": 0,
+      "retrieval": "hybrid-qdrant",
+      "retrieval_reason": "",
+      "reranker": "hybrid-mmr",
+      "latency": 0.063,
+      "mode_used": "extractive-check",
+      "top": [
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 1
+        },
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 168
+        },
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 90
+        }
+      ]
+    },
+    {
+      "id": "cisco-show-standby-brief",
+      "pass": true,
+      "citation_hit": true,
+      "keyword": true,
+      "pollution": 0,
+      "retrieval": "hybrid-qdrant",
+      "retrieval_reason": "",
+      "reranker": "hybrid-mmr",
+      "latency": 0.064,
+      "mode_used": "",
+      "top": [
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 26
+        },
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 47
+        },
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 116
+        }
+      ]
+    },
+    {
+      "id": "cisco-hsrp-tracking",
+      "pass": true,
+      "citation_hit": true,
+      "keyword": true,
+      "pollution": 0,
+      "retrieval": "hybrid-qdrant",
+      "retrieval_reason": "",
+      "reranker": "hybrid-mmr",
+      "latency": 0.1,
+      "mode_used": "",
+      "top": [
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 47
+        },
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 40
+        },
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 60
+        }
+      ]
+    },
+    {
+      "id": "cisco-hsrp-auth",
+      "pass": true,
+      "citation_hit": true,
+      "keyword": true,
+      "pollution": 0,
+      "retrieval": "hybrid-qdrant",
+      "retrieval_reason": "",
+      "reranker": "hybrid-mmr",
+      "latency": 0.071,
+      "mode_used": "",
+      "top": [
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 56
+        },
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 61
+        },
+        {
+          "vendor": "cisco",
+          "title": "Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400",
+          "page": 4
+        }
+      ]
+    }
+  ]
+}
