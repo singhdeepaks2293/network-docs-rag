@@ -86,12 +86,17 @@ class Reranker:
             text=(r.get("text","") or "").lower(); head=(r.get("heading","") or "").lower(); title=(r.get("title","") or "").lower()
             bm=sum((1.0/(1+df.get(t,0)))*(1+min(text.count(t),5)/5) for t in qset if t in text or t in head)
             sc=float(r.get("score",0))*8+bm
-            if qlow and len(qlow)>8 and qlow in text: sc+=2.0
+            hay=chr(32).join((head+chr(32)+text).split())
+            if qlow and len(qlow)>8 and chr(32).join(qlow.split()) in hay: sc+=3.0
+            if qlow.startswith(("show ","display ")):
+                ct=[t for t in qt if len(t)>=3]
+                hits=sum(1 for t in ct if t in hay or t.rstrip("s") in hay)
+                sc+=1.2*hits+(2.0 if ct and hits==len(ct) else 0)+(3.0 if chr(32).join(qlow.split()[:2]) in hay else 0)
             sc+=0.6*sum(1 for t in qset if t in head)+0.3*sum(1 for t in qset if t in title)
             if vendor and r.get("vendor")==vendor: sc+=0.5
             if protocol and chunk_matches_protocol(r,protocol): sc+=0.7
             sc+=0.5*sum(1 for st in states if st in text)
-            if title.startswith("sample"): sc-=0.15
+            if title.startswith("sample"): sc-=1.0
             if r.get("chunk_type") in ("command","config") and any(w in qlow for w in ("command","show ","configure","exact")): sc+=0.5
             scores.append(sc)
         return scores
@@ -417,6 +422,18 @@ class Searcher:
         except Exception: pass
         rows=self._semantic_sqlite(qv,vendor,product,limit,version)
         self.last_retrieval_reason=(self.last_retrieval_reason or "qdrant returned no usable hits (empty or orphan points; run sync-qdrant --recreate)")+"; used sqlite embeddings"; return rows,("sqlite-semantic-fallback" if rows else "fts-fallback")
+    def _inject_exact(self,rows,query,vendor=None):
+        q=chr(32).join(query.lower().split()); toks=[t for t in qtokens(query) if len(t)>=3]
+        if len(q)<=8: return rows
+        seen={r.get("chunk_id") for r in rows}; extra=[]
+        for r in self.store.all_chunks():
+            hay=chr(32).join(((r.get("heading") or "")+chr(32)+(r.get("text") or "")).lower().split())
+            if vendor and (r.get('vendor') or '').lower() not in ('',vendor.lower()): continue
+            exact=q in hay
+            cmd=q.startswith(("show ","display ")) and toks and toks[0] in hay.split()
+            if (exact or cmd) and r.get("chunk_id") not in seen:
+                seen.add(r.get("chunk_id")); d=dict(r); d.update(score=(2.0 if exact else 1.5 if chr(32).join(q.split()[:2]) in hay else 0.2),fts_rank=None,sem_rank=None); extra.append(d)
+        return rows+extra
     def search(self,query,vendor="",product="",limit=8,version=""):
         detected_vendor=detect_vendor(query); vendor=(vendor or detected_vendor or "").lower(); protocol=detect_protocol(query)
         fts=self._fts(query,vendor,product,max(limit*6,30),version)
@@ -439,6 +456,7 @@ class Searcher:
         if protocol:
             filtered=[r for r in rows if chunk_matches_protocol(r,protocol)]
             if filtered: rows=filtered
+        rows=self._inject_exact(rows,query,vendor)
         rows=sorted(rows,key=lambda r:-r["score"])[:max(limit*4,30)]
         out=self.reranker.rerank(query,rows,limit,vendor,protocol)
         for r in out: r["retrieval"]=self.last_retrieval; r["retrieval_reason"]=self.last_retrieval_reason; r["detected_vendor"]=detected_vendor; r["effective_vendor"]=vendor; r["detected_protocol"]=protocol
@@ -634,6 +652,14 @@ class GraphBuilder:
         if family=="evpn" and not causes:
             causes=[r for r in rows if r["relation"]=="CAUSED_BY" and (not vendor or (r.get("vendor") or "").lower()==vendor.lower()) and family_ok(r) and any(t in hay(r) for t in ["evpn","vxlan","nve","l2vpn"])]
         causes=sorted({r["dst_name"]:r for r in causes}.values(),key=cause_score,reverse=True)
+        if "drother" in ev:
+            vend=(vendor or "juniper").lower()
+            curated=[
+             ("normal DROther role: on broadcast multiaccess only DR/BDR form Full adjacency; DROther neighbors stay 2-Way with each other",9.0),
+             ("OSPF priority 0 or lower priority than DR/BDR candidates",7.0),
+             ("network type mismatch (broadcast vs point-to-point) between neighbors",6.0),
+             ("area, authentication, hello/dead timer or MTU mismatch preventing Full adjacency with DR/BDR",5.0)]
+            causes=[{"src_name":"ospf neighbor","dst_name":n,"relation":"CAUSED_BY","vendor":vend,"weight":w,"confidence":w/10,"title":"curated OSPF DROther guidance","page":None} for n,w in curated]+[r for r in causes if "sample" not in str(r.get("title") or "").lower()]
         cause_names={r["dst_name"].lower() for r in causes}
         for r in rows:
             if vendor and (r.get("vendor") or "").lower()!=vendor.lower(): continue

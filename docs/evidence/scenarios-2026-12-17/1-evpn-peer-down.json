@@ -1,0 +1,132 @@
+{
+  "id": "1-evpn-peer-down",
+  "timestamp_utc": "2026-12-17T07:51:45.761056+00:00",
+  "synthetic": true,
+  "input": {
+    "id": "1-evpn-peer-down",
+    "kind": "diagnose",
+    "evidence": "SYNTHETIC: EVPN peer down, VXLAN VTEP peer unreachable, BGP EVPN session down",
+    "question": "Why is the EVPN peer down?",
+    "vendor": "cisco",
+    "expect": [
+      "evpn",
+      "peer"
+    ]
+  },
+  "pass": true,
+  "expected_hits": [
+    "evpn",
+    "peer"
+  ],
+  "pollution": [],
+  "top_causes": [],
+  "checks": [],
+  "sources": [],
+  "output": {
+    "answer": "No match in your docs/graph for this evidence. I will not invent a cause.\n\nCollect more output and try again:\n- Full neighbor/adjacency summary for the protocol\n- The exact syslog lines around the event with timestamps\n- Interface status for the peer link\n- Relevant running-config section with secrets removed\n- Vendor, product and software version",
+    "mode_used": "extractive",
+    "matched": false,
+    "parsed": {
+      "vendor": "cisco",
+      "protocols": [
+        "BGP",
+        "EVPN",
+        "VXLAN"
+      ],
+      "states": [],
+      "syslog": [],
+      "ips": [],
+      "ases": []
+    },
+    "graph": {
+      "causes": [],
+      "checks": [
+        {
+          "src_name": "EVPN",
+          "src_type": "protocol",
+          "dst_name": "show bgp l2vpn evpn                         Displays BGP information for L2VPN-EVPN address",
+          "dst_type": "check",
+          "relation": "CHECK_WITH",
+          "chunk_id": 3822,
+          "weight": 0.8,
+          "confidence": 0.8,
+          "page": 22,
+          "title": "Configuring VXLAN BGP EVPN",
+          "vendor": "cisco",
+          "product": "nexus",
+          "version": "",
+          "source_path": "./data/docs/cisco/nexus-vpc-evpn/configuring_vxlan_bgp_evpn.pdf"
+        },
+        {
+          "src_name": "EVPN",
+          "src_type": "protocol",
+          "dst_name": "show nve vni                                Displays VNIs associated in the NVE.",
+          "dst_type": "check",
+          "relation": "CHECK_WITH",
+          "chunk_id": 3821,
+          "weight": 0.8,
+          "confidence": 0.8,
+          "page": 22,
+          "title": "Configuring VXLAN BGP EVPN",
+          "vendor": "cisco",
+          "product": "nexus",
+          "version": "",
+          "source_path": "./data/docs/cisco/nexus-vpc-evpn/configuring_vxlan_bgp_evpn.pdf"
+        },
+        {
+          "src_name": "EVPN",
+          "src_type": "protocol",
+          "dst_name": "show l2route evpn mac[all|evivlan-id]       Displays MAC and IP address information learnt by",
+          "dst_type": "check",
+          "relation": "CHECK_WITH",
+          "chunk_id": 3822,
+          "weight": 0.8,
+          "confidence": 0.8,
+          "page": 22,
+          "title": "Configuring VXLAN BGP EVPN",
+          "vendor": "cisco",
+          "product": "nexus",
+          "version": "",
+          "source_path": "./data/docs/cisco/nexus-vpc-evpn/configuring_vxlan_bgp_evpn.pdf"
+        },
+        {
+          "src_name": "EVPN",
+          "src_type": "protocol",
+          "dst_name": "show l2route evpn mac ip                                        Displays MAC IP routes.",
+          "dst_type": "check",
+          "relation": "CHECK_WITH",
+          "chunk_id": 3826,
+          "weight": 0.8,
+          "confidence": 0.8,
+          "page": 23,
+          "title": "Configuring VXLAN BGP EVPN",
+          "vendor": "cisco",
+          "product": "nexus",
+          "version": "",
+          "source_path": "./data/docs/cisco/nexus-vpc-evpn/configuring_vxlan_bgp_evpn.pdf"
+        },
+        {
+          "src_name": "EVPN",
+          "src_type": "protocol",
+          "dst_name": "show ip route vrfvrf-name                   Displays the IP routing table associated with a specific",
+          "dst_type": "check",
+          "relation": "CHECK_WITH",
+          "chunk_id": 3822,
+          "weight": 0.8,
+          "confidence": 0.8,
+          "page": 22,
+          "title": "Configuring VXLAN BGP EVPN",
+          "vendor": "cisco",
+          "product": "nexus",
+          "version": "",
+          "source_path": "./data/docs/cisco/nexus-vpc-evpn/configuring_vxlan_bgp_evpn.pdf"
+        }
+      ],
+      "fixes": [],
+      "causal_path": [],
+      "cause_scores": []
+    },
+    "sources": [],
+    "seconds": 0.78
+  }
+}

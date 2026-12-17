@@ -1,0 +1,43 @@
+{
+  "id": "4-unknown-honesty",
+  "timestamp_utc": "2026-12-17T07:51:45.761056+00:00",
+  "synthetic": true,
+  "input": {
+    "id": "4-unknown-honesty",
+    "kind": "diagnose",
+    "evidence": "SYNTHETIC: unknown frobnicate widget blinking purple, no known protocol",
+    "question": "What causes frobnicate widget purple blinking?",
+    "vendor": "",
+    "expect": [
+      "not in docs",
+      "no cause",
+      "unknown"
+    ]
+  },
+  "pass": true,
+  "expected_hits": [],
+  "pollution": [],
+  "top_causes": [],
+  "checks": [],
+  "sources": [],
+  "output": {
+    "answer": "No match in your docs/graph for this evidence. I will not invent a cause.\n\nCollect more output and try again:\n- Full neighbor/adjacency summary for the protocol\n- The exact syslog lines around the event with timestamps\n- Interface status for the peer link\n- Relevant running-config section with secrets removed\n- Vendor, product and software version",
+    "mode_used": "extractive",
+    "matched": false,
+    "retrieval_mode": "fts-fallback",
+    "parsed": {
+      "vendor": "",
+      "protocols": [],
+      "states": [],
+      "syslog": [],
+      "ips": [],
+      "ases": []
+    },
+    "graph": {
+      "causes": [],
+      "checks": []
+    },
+    "sources": [],
+    "seconds": 0.0
+  }
+}

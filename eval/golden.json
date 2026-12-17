@@ -350,6 +350,30 @@
       "forbid_vendors": [],
       "forbid_terms": [],
       "expect_not_found": false
+    },
+    {
+      "id": "r2-show-nve-peers",
+      "question": "show nve peers",
+      "keywords": [
+        "nve"
+      ],
+      "vendor": "cisco",
+      "expected_title": "Configuring VXLAN BGP EVPN",
+      "expected_pages": [
+        22
+      ]
+    },
+    {
+      "id": "r2-juniper-ospf-drother",
+      "question": "Juniper OSPF neighbor stuck in DROther",
+      "keywords": [
+        "ospf"
+      ],
+      "vendor": "juniper",
+      "expected_title": "SAMPLE Juniper OSPF adjacency stuck",
+      "expected_pages": [
+        1
+      ]
     }
   ]
 }
